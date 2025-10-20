@@ -118,6 +118,24 @@ h3 {
 }
 
 
+.real-btn {
+  background-color: darkblue;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.3s;
+}
+.real-btn:hover {
+  background-color: darkgreen;
+}
+
+
+
 #search {
   background: #fff;
   border-radius: 20px;
